@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Rashmika ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: "Georgia", serif;
+      overflow-y: auto;
+    }
+
+    /* Scroll-safe wrapper */
+    .page {
+      display: flex;
+      justify-content: center;
+      padding: 30px 15px 60px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .letter {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      width: 100%;
+      max-width: 650px;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 2.5s ease;
+    }
+
+    h1 {
+      text-align: center;
+      color: #e60073;
+      animation: glow 2s infinite alternate;
+    }
+
+    p {
+      font-size: 17px;
+      color: #333;
+      line-height: 1.8;
+      opacity: 0;
+      animation: textFade 1.5s forwards;
+    }
+
+    p:nth-of-type(1) { animation-delay: 0.8s; }
+    p:nth-of-type(2) { animation-delay: 1.6s; }
+    p:nth-of-type(3) { animation-delay: 2.4s; }
+    p:nth-of-type(4) { animation-delay: 3.2s; }
+    p:nth-of-type(5) { animation-delay: 4s; }
+    p:nth-of-type(6) { animation-delay: 4.8s; }
+
+    .signature {
+      margin-top: 30px;
+      text-align: right;
+      font-style: italic;
+      color: #555;
+      opacity: 0;
+      animation: textFade 1.5s forwards;
+      animation-delay: 5.6s;
+    }
+
+    /* Hearts layer (does NOT affect layout) */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -60px;
+      font-size: 22px;
+      opacity: 0.8;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-120vh) scale(1.4);
+        opacity: 0;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes textFade {
+      to { opacity: 1; }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 6px #ff4da6; }
+      to { text-shadow: 0 0 18px #ff1a8c; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating hearts (safe layer) -->
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-duration:9s;">❤️</div>
+    <div class="heart" style="left:25%; animation-duration:11s;">💕</div>
+    <div class="heart" style="left:40%; animation-duration:8s;">💖</div>
+    <div class="heart" style="left:60%; animation-duration:10s;">❤️</div>
+    <div class="heart" style="left:75%; animation-duration:12s;">💕</div>
+    <div class="heart" style="left:90%; animation-duration:9s;">💖</div>
+  </div>
+
+  <div class="page">
+    <div class="letter">
+      <h1>My Love, Rashmika ❤️</h1>
+
+      <p>
+        Even though we were in the same college but in different sections —
+        my heart somehow always found its way to you.
+      </p>
+
+      <p>
+        After college, every day at 3 o’clock in the garden became magical.
+        Those moments with you, sharing our thoughts and little stories,
+        felt like the world slowed down just for us.
+      </p>
+
+      <p>
+        I still remember that day when we were talking, lost in our moment,
+        and your friend Snehitha called you away.
+        You looked at me, said sorry, and walked away.
+      </p>
+
+      <p>
+        In that small moment, I felt a little sadness —
+        not because you left, but because I realized
+        how much your presence means to me.
+      </p>
+
+      <p>
+        But more than sadness, my heart was filled with gratitude.
+        Grateful that I have you.
+        Grateful for your kindness, your care,
+        and for every second you choose to spend with me.
+      </p>
+
+      <p>
+        Rashmika, you are not just someone I meet every day.
+        You are someone my heart quietly waits for —
+        every afternoon, every smile, every heartbeat.
+      </p>
+
+      <div class="signature">
+        Forever grateful for you,<br>
+        With all my heart ❤️
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
